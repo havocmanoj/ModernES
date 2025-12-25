@@ -13,5 +13,5 @@
  const numbers = [1, 2, 3, 4, 5, 6, 7]
 
  //numbers.map((number)=> number*2) // it has a function but its not stored so it will give the old value, so we have to save it
- const num = numbers.map((number)=> number*2)
- console.log(num)
+ const squaredNum = numbers.map((number)=> number*2)
+ console.log(squaredNum)

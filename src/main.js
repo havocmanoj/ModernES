@@ -6,8 +6,7 @@
         console.log("Local "+apple);
      }
 
-
  console.log("Global Apple Element:", apple );
  console.log("Hello World");
 
-    greet();    
+   greet();

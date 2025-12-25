@@ -28,17 +28,27 @@ const users =[ {
 // })
 //console.log(fruits.toString())
 //fruits[3] = 'banana'
-//--------------------------------------------------------
-
-// To push values end of the array; unshift using for push the values in the start of the array;
-//fruits.push('orange', 'berry')
-// To remove the last element from array; shift using for remove from the start of the array;
 
 //--------------------------------------------------------
+    //Modifying Methods (Mutate the Original Array) 
+//--------------------------------------------------------
+// push(...items): Adds one or more elements to the end of an array and returns the new length.
+// unshift(...items): Adds one or more elements to the beginning of an array and returns the new length.
+// fruits.push('orange', 'berry')
+// pop(): Removes the last element from an array and returns that element.
+// shift(): Removes the first element from an array and shifts all other elements to a lower index, returning the removed element.
+//splice(start, deleteCount, ...items): A versatile method that can insert, remove, or replace elements at a specific index. It returns an array of the removed elements.
 
-//Slice
+//--------------------------------------------------------
+    // Non-Modifying Methods (Return a New Array) 
+//--------------------------------------------------------
+//map(callbackFn): Creates a new array populated with the results of calling a provided function on every element in the array.
+//filter(callbackFn): Creates a new array with all elements that pass the test implemented by the provided function.
+//concat(...arrays): Merges two or more arrays, returning a new, combined array.
+//slice(start, end): Extracts a portion of an array into a new, shallow-copied array object.
 const myFruit = fruits.slice(2,6) // will remove first and fourth element
 //console.log(myFruit)
+
 
 //Splice
 //const notMyfruit = fruits.splice(2,6)

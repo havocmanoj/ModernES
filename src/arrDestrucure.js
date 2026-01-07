@@ -15,12 +15,15 @@
   //console.log(firstName)
 
   //5.Rest syntax or Spread operator syntax
-  //let [one, two, three, ...remaining] = [1, 2, 3, 4, 5, 6, 7]
+  //let [one, two, three, ...remaining] = [1, 2, 3, 4, 5, 6, 7, 8, 9]
   //console.log(one, two, three, ...remaining)
-  
+  // let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+  // let [one, two, three, ...balance] = numbers
+  // console.log(one, two, three, ...balance)
   //6. Nested array destructure
-  let [one, two, [three, four], five, six ] = [1, 2, [3, 4], 5, 6]
-  //console.log(one, two, three, four, five, six)
+  //let [one, two, [three, four], five, six ] = [1, 2, [3, 4], 5, 6]
+   //console.log(one, two, three, four, five, six)
   
   // Funtions
   function myName(){
@@ -38,7 +41,7 @@
 
   //for( let num of myNum ){ console.log(firstName)} normal syntax
   for (let [fName, lName, gmail]of myDetails){
-    console.log(`Hi this is ${fName}, My Last name is ${lName} and My Gmail id is ${gmail} `)
+    //console.log(`Hi this is ${fName}, My Last name is ${lName} and My Gmail id is ${gmail} `)
   }
 
 // practice 
@@ -72,4 +75,4 @@ const response = {
 };
 
 let [num1, num2, num3] = response.data;
-console.log(num1, num2, num3);
+//console.log(num1, num2, num3);
